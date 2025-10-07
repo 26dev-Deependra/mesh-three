@@ -1,0 +1,67 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment and development
+.venv/
+venv/
+env/
+/venv/
+/env/
+.idea/  # PyCharm/IntelliJ
+*.swp   # Vim temporary files
+*.bak   # Backup files
+
+# Interpreters and build systems
+# for example, conda environments
+conda-bld/
+
+# Testing
+.pytest_cache/
+.tox/
+
+# Python documentation
+docs/_build/
+
+# Jupyter Notebook files
+.ipynb_checkpoints
+
+# IDE and Editor-specific files
+.vscode/  # VS Code
+*.sublime-workspace  # Sublime Text
+
+# Logs and temporary data
+*.log
+tmp/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Sensitive / Configuration files (add any specific files here)
+*.env
+.env
+config.json  # If it contains secrets
+secrets.yaml
